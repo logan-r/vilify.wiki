@@ -60,7 +60,7 @@ In the lab can choose 3 different items to combined, to create a potion/tower/mo
 
 Damage: **Least** (as compared to monsters and potions)
 Life: **Most** (as compared to monsters and potions). Lasts forever unless you choose to remove it.
-Defense Towers are placed **off** the path. They shoot bullets, rays, freeze rays, etc. at monsters that pass within their attack range.
+Defense Towers are placed **off** the path. They shoot bullets, rays, freeze rays, etc. at Super Heroes that pass within their attack range.
 *Example:
 Ray Tower (shoots out rays to damage monsters)*
 
