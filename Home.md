@@ -1,6 +1,6 @@
 Welcome to the Vilify wiki!
 
-Join the project
+[Join the project](wiki:Collaborators)
 
 
 ***
