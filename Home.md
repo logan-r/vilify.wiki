@@ -62,7 +62,31 @@ Damage: **Least** (as compared to monsters and potions)
 Life: **Most** (as compared to monsters and potions). Lasts forever unless you choose to remove it.
 Defense Towers are placed **off** the path. They shoot bullets, rays, freeze rays, etc. at Super Heroes that pass within their attack range.
 *Example:
-Ray Tower (shoots out rays to damage monsters)*
+Ray Tower (shoots out rays to damage Super Heroes)*
 
 
 ***
+
+
+**Monsters:**
+
+Damage: **Medium** (as compared to towers and potions)
+Life: **Medium** (as compared to towers and potions)
+Monsters are placed **on** the path, When a super hero gets within one square of it they start fighting. Each deals damage though some sort of combat system, until one of them is dead. Monster are usually much stronger than super heroes of the same level of game play.
+*Example:
+Zombie (a high life low, level monster)*
+
+
+***
+
+
+**Potions:**
+
+Damage: **High** (as compared to towers and monsters)
+Life: **Low** (as compared to towers and monsters). *Can only be used once.*
+To uses a potion select it (from some inventory menu), and then select a square on the map. You (the mad scientist) will fire the potion out of a cannon, from a square by the doomsday machine (this square will be off the path so you (the mad scientist), or the cannon **can not** be attacked by super heroes). The potion will be aimed at the square you selected. When it hits that square it will effect the super hero(es) on and/or around that square.
+*Example #1:
+Poison Potion (any super hero(es) on the targeted square will be poisoned (take a small amount of damage for the rest of the game, or until they die))*
+
+*Example #2:
+Fireball Potion (when it hits the targeted square it explodes, any super hero(es) on or within one square will take a high amount of damage)*
