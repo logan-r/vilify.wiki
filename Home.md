@@ -4,7 +4,7 @@ Welcome to the Vilify wiki!
 ***
 
 
-[Join the Project](wiki/Collaborators)
+[Join the Vilify Project](wiki/Collaborators)
 
 
 ***
