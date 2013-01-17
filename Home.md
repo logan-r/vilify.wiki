@@ -15,3 +15,4 @@ Click the edit button on the file you want to edit.
 1. [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
 2. [Codecademy Web Fundamentals Track](http://www.codecademy.com/tracks/web)
 3. [Codecademy Draw with JavaScript Project](http://www.codecademy.com/courses/web-beginner-en-SWM11/0?curriculum_id=50b91eda28c2fb212300039e#!/exercises/0)
+4. [Canvas Tutorial](https://developer.mozilla.org/en-US/docs/HTML/Canvas/Tutorial?redirectlocale=en-US&redirectslug=Canvas_tutorial)
