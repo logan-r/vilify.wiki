@@ -1,10 +1,6 @@
 
 [Join the Vilify Project](wiki/Collaborators)
 
-
-***
-
-
 ## Developer Guidelines:
 
 ### Game Rules:
