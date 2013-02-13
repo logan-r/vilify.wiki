@@ -4,4 +4,4 @@ Put you tower ideas below:
 Tower stats:
 * Damage (will be effected by heroes resistance, randomness, etc.)
 * Range
-* if you can think of other ideas add them
+* **If you can think of other stats, add them.**
