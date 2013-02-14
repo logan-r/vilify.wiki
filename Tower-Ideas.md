@@ -1,7 +1,7 @@
 ### Tower Ideas
 * Laser Tower (shoots laser beams)
 * Freeze Ray Tower (shoots freeze rays)
-* Force Field Tower (Generates a circular force field around it self that heroes move slower through)
+* Force Field Tower (Generates a circular force field around it that heroes move slower through)
 * **Need much more!**
 
 
