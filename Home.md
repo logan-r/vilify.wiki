@@ -1,5 +1,8 @@
 [Join the Vilify Project](wiki/Collaborators)
 
+## Game Design:
+[Tower Ideas](wiki/Tower-Ideas)
+
 ## Developer Guidelines:
 
 ### Game Rules:
