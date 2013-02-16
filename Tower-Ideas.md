@@ -12,6 +12,7 @@
 * Damage (will be effected by heroes resistance, randomness, etc.)
 * Range
 * Rate of Fire
+* Materials (what and how much)
 * **If you can think of other stats, add them.**
 
 
@@ -22,5 +23,9 @@
     name(string) : {
         "damage": damage(int),
         "range": range(int),
-        "rate": rate(float)
+        "rate": rate(float),
+        "materials": {
+            "stuffs": amount(int),
+            "other stuffs": amount(int)
+        }
     }
