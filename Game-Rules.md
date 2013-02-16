@@ -14,7 +14,7 @@ If you don't know what a tower defense game is, read [wikipedia.org/wiki/Tower_d
 
 **Game Objective:**
 
-Don't let the Super Heroes get to your doomsday device or the will destroy it! (and you lose) Kill all 24 waves of Super Heroes (one per hour) to win!
+Don't let the Super Heroes get to your doomsday device or they will destroy it! (and you lose) Kill all 24 waves of Super Heroes (one per hour) to win!
 
 
 ***
@@ -22,7 +22,7 @@ Don't let the Super Heroes get to your doomsday device or the will destroy it! (
 
 **Game Interface:**
 
-The game takes place on a 7x7 grid of which some are part of a path that leads from the lab entrance (where the Super Heroes spawn) to the doomsday device. Super Heroes **can not** leave they path. Also there are shop and lab buttons.
+The game takes place on a 7x7 grid of which some are part of a path that leads from the lab entrance (where the Super Heroes spawn) to the doomsday device. Super Heroes **can not** leave the path. Also there are shop and lab buttons.
 
 
 ***
