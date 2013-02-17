@@ -13,6 +13,7 @@
 * Range
 * Rate of Fire
 * Materials (what and how much)
+* Special Effects
 * **If you can think of other stats, add them.**
 
 
@@ -27,5 +28,9 @@
         "materials": {
             "stuffs": amount(int),
             "other stuffs": amount(int)
+        }
+        "effects": {
+            "name of effect": value(int), // If it's a "slow", then how much would it slow the heroes down?
+            "another effect": value(int)
         }
     }
