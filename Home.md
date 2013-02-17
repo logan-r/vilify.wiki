@@ -5,8 +5,6 @@
 
 ## Developer Guidelines:
 
-## Developer Guidelines:
-
 ### Game Rules:
 Before you do anything else you should [read the game rules](wiki/Game-Rules). This will show you what we are trying to develop. Also you should check it regularly for any updates.
 
