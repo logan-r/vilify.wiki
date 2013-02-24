@@ -3,6 +3,7 @@
 ## Game Design:
 * [Tower Ideas](wiki/Tower-Ideas)
 * [Game Rules](wiki/Game-Rules)
+* [Effects](wiki/Effects)
 
 ## Developer Guidelines:
 
