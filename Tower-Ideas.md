@@ -1,7 +1,9 @@
 ### Tower Ideas
-* Laser Tower (shoots laser beams)
-* Freeze Ray Tower (shoots freeze rays)
-* Force Field Tower (Generates a circular force field around it that heroes move slower through)
+* Ray Tower
+* Freeze Tower
+* Double Ray Tower
+* Lazer Tower
+* Lightning Tower
 * **Need much more!**
 
 
@@ -30,7 +32,7 @@
             "other stuffs": amount(int)
         }
         "effects": {
-            "name of effect": value(int), // If it's a "slow", then how much would it slow the heroes down?
+            "name of effect": value(int),
             "another effect": value(int)
         }
     }
