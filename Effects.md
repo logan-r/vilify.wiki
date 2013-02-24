@@ -1,15 +1,29 @@
 **Freeze**
+
 Makes hero stay still for an amount of time.
+
 value = # of seconds hero frozen for.
 
+***
+
 **Weaken**
+
 Lowers hero attack by some %.
+
 value = % hero weakened
 
+***
+
 **Slow**
+
 Slows hero by some %.
+
 value = % hero slowed
 
+***
+
 **Transform**
+
 Turns hero into goblin or werewolf depending on hero type (higher the hero level the more resistant they are to this)
+
 value = 1
