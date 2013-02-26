@@ -32,6 +32,6 @@ value = 1
 
 **Poison**
 
-Deals persistent damage over time for a set number of seconds depending on the power of the potion/tower.
+Deals persistent damage over time for a set number of seconds, depending on the power of the potion/tower.
 
 value = damage/time
