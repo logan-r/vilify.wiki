@@ -27,3 +27,11 @@ value = % hero slowed
 Turns hero into goblin or werewolf depending on hero type (higher the hero level the more resistant they are to this)
 
 value = 1
+
+***
+
+**Poison**
+
+Deals persistent damage over time for a set number of seconds depending on the power of the potion/tower.
+
+value = damage/time
