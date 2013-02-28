@@ -5,6 +5,9 @@
 * [Game Rules](wiki/Game-Rules)
 * [Effects](wiki/Effects)
 
+## Asset Creation:
+* [Main Page](wiki/Asset-Creation)
+
 ## Developer Guidelines:
 
 ### Game Rules:
