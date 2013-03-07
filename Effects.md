@@ -35,3 +35,11 @@ value = 1
 Deals persistent damage over time for a set number of seconds, depending on the power of the potion/tower.
 
 value = damage/time
+
+***
+
+**Corrosion**
+
+weakens hero's armour by 1 point/second
+
+value = armour-(time/power)
