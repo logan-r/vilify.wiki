@@ -13,11 +13,11 @@
 ### Game Rules:
 Before you do anything else you should [read the game rules](wiki/Game-Rules). This will show you what we are trying to develop. Also you should check it regularly for any updates.
 
-### Playing/Testing Vilify
-Download the project, extract the files and open index.html in a modern web browser. When Vilify is completed it will be put online for all to play.
-
 ### Coding Style Guidelines
 [Coding Style Guidelines](https://github.com/Logi0/vilify/wiki/Coding-Style-Guidelines)
+
+### Playing/Testing Vilify
+Download the project, extract the files and open index.html in a modern web browser. When Vilify is completed it will be put online for all to play.
 
 ### Tutorials
 1. [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
