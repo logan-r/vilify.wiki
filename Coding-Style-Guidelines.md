@@ -21,18 +21,6 @@ function setWidth( width ) { }
 </pre>
 
 ## Indentation
-Use tabs for indentation, not spaces.
-
-## Spacing
-Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space after opening parentheses and before closing parentheses. Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
-There should only be one variable declaration/initialization per line. Example:
-<pre>
-var x = 2, // Good
-    y = 3, // Good
-    z = 4, w = 5; // Bad
-</pre>
-
-## Indentation
 Use tab for indentation, and use space for aligning things.
 <pre>
 var a     = 1, // Spaces
@@ -43,4 +31,13 @@ var a     = 1, // Spaces
 while ( true ) {
     console.log("Hello World!"); // Tab
 }
+</pre>
+
+## Spacing
+Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space after opening parentheses and before closing parentheses. Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
+There should only be one variable declaration/initialization per line. Example:
+<pre>
+var x = 2, // Good
+    y = 3, // Good
+    z = 4, w = 5; // Bad
 </pre>
