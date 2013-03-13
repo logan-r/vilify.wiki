@@ -34,7 +34,7 @@ while ( true ) {
 </pre>
 
 ## Spacing
-Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space after opening parentheses and before closing parentheses. Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
+Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space after opening parentheses and before closing parentheses except when next to a curly brace (i.e. `({`, `})`, would have no space). Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
 There should only be one variable declaration/initialization per line. Example:
 <pre>
 var x = 2, // Good
