@@ -29,7 +29,7 @@ var a     = 1, // Spaces
     hello = 1
 
 while ( true ) {
-    console.log("Hello World!"); // Tab
+    console.log( "Hello World!" ); // Tab
 }
 </pre>
 
