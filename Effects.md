@@ -30,7 +30,7 @@ value = 1
 
 ***
 
-**Poison**
+**Poison/Burn**
 
 Deals persistent damage over time for a set number of seconds, depending on the power of the potion/tower.
 
@@ -43,3 +43,11 @@ value = damage/time
 weakens hero's armour by 1 point/second
 
 value = armour-(time/power)
+
+***
+
+**Curse**
+
+EITHER drains Hero's health while buffing monster's health or drains hero's health in the same way as poison
+
+value = (health-(time/damage))+monster health
