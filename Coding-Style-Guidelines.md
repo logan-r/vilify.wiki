@@ -31,3 +31,16 @@ var x = 2, // Good
     y = 3, // Good
     z = 4, w = 5; // Bad
 </pre>
+
+## Indentation
+Use tab for indentation, and use space for aligning things.
+<pre>
+var a     = 1, // Spaces
+    b     = 1, // Spaces
+    c     = 1, // Spaces
+    hello = 1
+
+while ( true ) {
+    console.log("Hello World!"); // Tab
+}
+</pre>
