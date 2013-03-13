@@ -1,10 +1,12 @@
 ### Tower Ideas
-* Ray Tower
+* Basic Tower
+* Laser Tower
 * Freeze Tower
-* Double Ray Tower
-* Lazer Tower
+* Dust Tower
+* Flame Tower
+* Posion Tower
 * Lightning Tower
-* **Need much more!**
+* Cursed Tower
 
 
 ***
