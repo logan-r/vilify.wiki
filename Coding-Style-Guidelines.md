@@ -23,10 +23,10 @@ function setWidth( width ) { }
 ## Indentation
 Use tab for indentation, and use space for aligning things.
 <pre>
-var a     = 1, // Spaces
-    b     = 1, // Spaces
-    c     = 1, // Spaces
-    hello = 1
+var a     = 1 // Spaces
+var b     = 1 // Spaces
+var c     = 1 // Spaces
+var hello = 1
 
 while ( true ) {
     console.log( "Hello World!" ); // Tab
