@@ -40,12 +40,46 @@ In the shop there are 2 different categories of items:
 
 **Lab:**
 
-In the lab can choose 3 different items to combined, to create a potion/tower/monster:
- - if you use 3 chemicals you will get a potion
- - if you use 3 electronic pieces you will get a defense tower
- - if you use 2 chemicals and 1 electronic piece you will get either a potion or a monster
- - if you use 1 chemical and 2 electronic pieces you will get either a defense tower or a monster
+When you kill heroes they drop materials. Materials come in two categories: Chemicals and Electronic Pieces (possibly to be renamed?). They each have a value measuring their worth from 1 to 5 (5 being the best).
 
+Over on the side of the screen you have a "lab", which is just 3 boxes stacked vertically. When you pick up a material (by clicking on it), it goes into the 1st open box. When all 3 boxes are filled, they combined together, creating a new Tower, Monster, or Potion for you to place on the map.
+
+Their should be 8 Towers, 8 Monsters, and 8 Potions (we currently need 3 more Monsters and 2 more Potions). Each increasing in rank/level (so the 8th tower would be much better than the 1st tower).
+
+* If all 3 of the materials are Chemicals you get a Potion
+* If all 3 of the materials are Electronic Pieces you get a Tower
+* If 2 of the materials are Chemicals and 1 is an Electronic Piece there is a 50% chance you will get a Potion and a 50% chance you will get a Monster
+* If 2 of the materials are Electronic Pieces and 1 is a Chemical there is a 67% chance you will get a Tower and a 33% chance you will get a Monster
+
+This creates a 5/16 Potion, 5/16 Monster, and 6/16 Tower split.
+
+To find the rank/level of the Tower/Potion/Monster, add the value/worth of the 3 materials and set that equal to `V`.
+
+    3 <= V <= 15
+    V += randint(1, 4)
+    V -= 3
+    1 <= V <= 16
+
+Use the following table to find the rank/level `R` (if there are 2 values there is a 67% chance it will be the last value and a 33% chance that it will be the first):
+
+    V | R
+    ========
+     1| 1
+     2| 2, 1
+     3| 1, 2
+     4| 3, 2
+     5| 2, 3
+     6| 4, 3
+     7| 3, 4
+     8| 5, 4
+     9| 4, 5
+    10| 6, 5
+    11| 5, 6
+    12| 7, 6
+    13| 6, 7
+    14| 8, 7
+    15| 7, 8
+    16| 8
 
 ***
 
