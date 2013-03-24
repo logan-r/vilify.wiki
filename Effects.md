@@ -40,14 +40,14 @@ value = damage/time
 
 **Corrosion**
 
-weakens hero's armour by 1 point/second
+does extra damage to armuor
 
-value = armour-(time/power)
+extra damage = value
 
 ***
 
 **Curse**
 
-EITHER drains Hero's health while buffing monster's health or drains hero's health in the same way as poison
+Drains Hero's health while buffing monster's health.
 
 value = (health-(time/damage))+monster health
