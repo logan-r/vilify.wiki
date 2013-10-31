@@ -17,7 +17,7 @@ Major functions and methods should have header comments explaining what the func
  * Sets the width of the canvas.
  * width: (int) The width to set the canvas to.
  */
-function setWidth( width ) { }
+function setWidth(width) { }
 </pre>
 
 ## Indentation
@@ -28,13 +28,13 @@ var b     = 1 // Spaces
 var c     = 1 // Spaces
 var hello = 1
 
-while ( true ) {
-    console.log( "Hello World!" ); // Tab
+while (true) {
+    console.log("Hello World!"); // Tab
 }
 </pre>
 
 ## Spacing
-Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space after opening parentheses and before closing parentheses except when next to a curly brace (i.e. `({`, `})`, would have no space). Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
+Spacing is your friend. It makes everything more readable. Put a space before and after operators (`+`, `+=`, `-`, `-=`, `*`, `*=`, etc.) Put a space before the opening parentheses and after the closing parentheses in control statements (`if ( ... ) {`, `for ( ... ) {`, `while ( ... ) {`, etc.)<br /><br />
 There should only be one variable declaration/initialization per line. Example:
 <pre>
 var x = 2, // Good
