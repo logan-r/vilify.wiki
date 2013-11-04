@@ -9,7 +9,7 @@ Rank 2 Towers:<br>
 **[TA]** Laser tower<br>
 **[CC]** Ice tower<br>
 **[CA]** Curse tower<br>
-**[AA]**
+**[AA]** Wormhole tower
 
 ### Current Tower Data Format
     upgrade(string) : {
