@@ -46,3 +46,18 @@ Drops bombs that do high damage over a big area but the tower's rate-of-fire is 
 **image**: none<br>
 **upgrade**: TA<br>
 Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
+
+### Ice tower
+**image**: none<br>
+**upgrade**: CC<br>
+Freezes heroes. While frozen heroes can't move but take only a small portion of the damage they would normally take.
+
+### Curse tower
+**image**: none<br>
+**upgrade**: CA<br>
+TODO
+
+### Wormhole tower
+**image**: none<br>
+**upgrade**: AA<br>
+Does little (or no) damage but teleports heroes back towards start.
