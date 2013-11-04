@@ -1,4 +1,7 @@
-Here is a list of all are current towers.
+Rank 1 Towers:
+**T:** Bullet tower<br>
+**C:** Dust tower<br>
+**A:** Flame tower
 
 ### Current Tower Data Format
     upgrade(string) : {
