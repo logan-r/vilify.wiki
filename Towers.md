@@ -11,6 +11,18 @@ Rank 2 Towers:<br>
 **[CA]** Curse tower<br>
 **[AA]** Wormhole tower
 
+Rank 3 Towers:<br>
+**[TTT]** Lightning tower<br>
+**[TTC]** Missile tower<br>
+**[TTA]**<br>
+**[TCC]**<br>
+**[TCA]**<br>
+**[TAA]** Death ray tower<br>
+**[CCC]** Radiation tower<br>
+**[CCA]** Antimatter tower<br>
+**[CAA]**<br>
+**[AAA]** 
+
 ### Current Tower Data Format
     upgrade(string) : {
         "name": name(string),
