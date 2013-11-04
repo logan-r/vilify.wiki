@@ -1,7 +1,7 @@
 **Rank 1 Towers:**<br>
 **T:** Bullet tower<br>
 **C:** Dust tower<br>
-**A:** Flame tower
+**A:** Slime tower
 
 ### Current Tower Data Format
     upgrade(string) : {
