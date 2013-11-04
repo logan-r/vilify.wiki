@@ -1,14 +1,14 @@
 ### Bullet tower
-*image*: none
-*upgrade*: T
+*image*: none<br>
+*upgrade*: T<br>
 Insert description here
 
 ### Dust tower
-*image*: none
-*upgrade*: C
+*image*: none<br>
+*upgrade*: C<br>
 Insert description here
 
 ### Slime tower
-*image*: none
-*upgrade*: A
+*image*: none<br>
+*upgrade*: A<br>
 Insert description here
