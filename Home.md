@@ -1,14 +1,3 @@
-[Join the Vilify Project](wiki/Collaborators)
-
-## Game Design:
-* [Tower Ideas](wiki/Tower-Ideas)
-* [Map Ideas](wiki/Map-Ideas)
-* [Game Rules](wiki/Game-Rules)
-* [Effects](wiki/Effects)
-
-## Asset Creation:
-* [Main Page](wiki/Asset-Creation)
-
 ## Developer Guidelines:
 
 ### Game Rules:
