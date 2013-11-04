@@ -31,3 +31,18 @@ Emits clouds of dust that do very, very little damage. Cloud slows heroes and in
 **image**: none<br>
 **upgrade**: A<br>
 Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
+
+### Higher level bullet tower (needs better name)
+**image**: none<br>
+**upgrade**: TT<br>
+Fires bullets and doesn't do much else.
+
+### Bomb tower
+**image**: none<br>
+**upgrade**: TC<br>
+Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
+
+### Laser tower
+**image**: none<br>
+**upgrade**: TA<br>
+Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
