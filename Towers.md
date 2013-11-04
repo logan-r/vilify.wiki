@@ -1,18 +1,9 @@
 Here is a list of all are current towers.
 
 ### Current Tower Data Format
-    name(string) : {
-        "damage": damage(int),
-        "range": range(int),
-        "rate": rate(float),
-        "materials": {
-            "stuffs": amount(int),
-            "other stuffs": amount(int)
-        }
-        "effects": {
-            "name of effect": value(int),
-            "another effect": value(int)
-        }
+    upgrade(string) : {
+        "name": name(string),
+        "image": url(string)
     }
 
 ### Bullet tower
