@@ -1,4 +1,4 @@
-### Rank 1 Towers:
+**Rank 1 Towers:**<br>
 **T:** Bullet tower<br>
 **C:** Dust tower<br>
 **A:** Flame tower
