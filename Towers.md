@@ -20,14 +20,14 @@ Rank 2 Towers:<br>
 ### Bullet tower
 **image**: none<br>
 **upgrade**: T<br>
-Insert description here
+Fires bullets and doesn't do much else.
 
 ### Dust tower
 **image**: none<br>
 **upgrade**: C<br>
-Insert description here
+Emits clouds of dust that do very, very little damage. Cloud slows heroes and invisible heroes become visible while in the dust cloud.
 
 ### Slime tower
 **image**: none<br>
 **upgrade**: A<br>
-Insert description here
+Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
