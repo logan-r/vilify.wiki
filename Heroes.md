@@ -7,6 +7,7 @@
 * Chomefly
 * Djinn
 * Spynes
+* Electri-Fire
 * The Tank
 * NEED MANY MANY MORE
 
