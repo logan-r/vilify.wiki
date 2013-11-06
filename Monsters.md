@@ -1,7 +1,7 @@
 Rank 1 Monsters:<br>
 **[T]** Robot<br>
 **[C]** Zombie<br>
-**[A]** Alien bug (need better name)
+**[A]** Insectoid
 
 Rank 2 Monsters:<br>
 **[TT]** <br>
