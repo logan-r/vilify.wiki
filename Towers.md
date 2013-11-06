@@ -59,7 +59,7 @@ Fires bullets and doesn't do much else.
 Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
 
 ### Laser tower
-**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
+**image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1487327/2928e006-4732-11e3-9e69-5003b2d3e037.png)<br>
 **upgrade**: TA<br>
 Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
 
