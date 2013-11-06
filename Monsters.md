@@ -23,8 +23,12 @@ Rank 3 Monsters:<br>
 **[CAA]**<br>
 **[AAA]** Overlord
 
+***
+
 ### Current Tower Data Format
     //TODO
+
+***
 
 ### UFO
 **upgrade**: TA<br>
