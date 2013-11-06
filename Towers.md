@@ -34,7 +34,7 @@ Rank 3 Towers:<br>
 ***
 
 ### Bullet tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: T<br>
 Fires bullets and doesn't do much else.
 
@@ -44,7 +44,7 @@ Fires bullets and doesn't do much else.
 Emits clouds of dust that do very, very little damage. Cloud slows heroes and invisible heroes become visible while in the dust cloud.
 
 ### Slime tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: A<br>
 Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
 
@@ -54,22 +54,22 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 Fires bullets and doesn't do much else.
 
 ### Bomb tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: TC<br>
 Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
 
 ### Laser tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: TA<br>
 Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
 
 ### Ice tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: CC<br>
 Freezes heroes. While frozen heroes can't move but take only a small portion of the damage they would normally take.
 
 ### Curse tower
-**image**: none<br>
+**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: CA<br>
 TODO
 
