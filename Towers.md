@@ -23,11 +23,15 @@ Rank 3 Towers:<br>
 **[CAA]**<br>
 **[AAA]** 
 
+***
+
 ### Current Tower Data Format
     upgrade(string) : {
         "name": name(string),
         "image": url(string)
     }
+
+***
 
 ### Bullet tower
 **image**: none<br>
