@@ -1,6 +1,7 @@
 * Agent
 * Sidekick
 * Waterborg
+* Freezar
 * Falcon
 * Inferno
 * The Samurai
