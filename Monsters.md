@@ -26,7 +26,6 @@ Rank 3 Monsters:<br>
 ### Current Tower Data Format
     //TODO
 
-### Monster name
-**stat**: value<br>
-**upgrade**: T<br>
-Insert description here...
+### UFO
+**upgrade**: TA<br>
+Fast, flying, moderate damage, short range attack but very low life.
