@@ -1,10 +1,10 @@
 Rank 1 Monsters:<br>
-**[T]** Robot<br>
+**[T]** Scrapyard Robot<br>
 **[C]** Zombie<br>
 **[A]** Insectoid
 
 Rank 2 Monsters:<br>
-**[TT]** <br>
+**[TT]** RoboGuard2000<br>
 **[TC]** <br>
 **[TA]** UFO<br>
 **[CC]** Abomination<br>
@@ -17,7 +17,7 @@ Rank 3 Monsters:<br>
 **[TTA]** Gravitron<br>
 **[TCC]**<br>
 **[TCA]**<br>
-**[TAA]** <br>
+**[TAA]**<br>
 **[CCC]** Mummy<br>
 **[CCA]** Demon<br>
 **[CAA]**<br>
