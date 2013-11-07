@@ -33,7 +33,7 @@ Rank 3 Towers:<br>
 
 ***
 
-### Bullet tower
+### Machine gun tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: T<br>
 Fires bullets and doesn't do much else.
@@ -48,7 +48,7 @@ Emits clouds of dust that do very, very little damage. Cloud slows heroes and in
 **upgrade**: A<br>
 Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
 
-### Higher level bullet tower (needs better name)
+### Gatling tower (needs better name)
 **image**: none<br>
 **upgrade**: TT<br>
 Fires bullets and doesn't do much else.
