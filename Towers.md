@@ -1,10 +1,10 @@
 Rank 1 Towers:<br>
-**[T]** Bullet tower<br>
+**[T]** Machine gun tower<br>
 **[C]** Dust tower<br>
 **[A]** Slime tower
 
 Rank 2 Towers:<br>
-**[TT]** Higher level bullet tower (needs better name)<br>
+**[TT]** Gatling tower<br>
 **[TC]** Bomb tower<br>
 **[TA]** Laser tower<br>
 **[CC]** Ice tower<br>
@@ -15,7 +15,7 @@ Rank 3 Towers:<br>
 **[TTT]** Lightning tower<br>
 **[TTC]** Missile tower<br>
 **[TTA]**<br>
-**[TCC]**<br>
+**[TCC]** Plasma tower<br>
 **[TCA]** Death ray tower<br>
 **[TAA]**<br>
 **[CCC]** Radiation tower<br>
@@ -97,3 +97,8 @@ Shoots rays that deal a huge amount of damage, slow rate of fire.
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/5432424/1479970/89da9aac-4697-11e3-8a63-e017185de449.png)<br>
 **upgrade**: CCC<br>
 Create a radiation cloud that deals high damage and also some effect (to be determined).
+
+### Hypnosis tower
+**image**: none<br>
+**level**: CAA<br>
+A stronger version of the ice tower, hypnotised heroes take normal damage.
