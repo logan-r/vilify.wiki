@@ -16,8 +16,8 @@ Rank 3 Towers:<br>
 **[TTC]** Missile tower<br>
 **[TTA]**<br>
 **[TCC]**<br>
-**[TCA]**<br>
-**[TAA]** Death ray tower<br>
+**[TCA]** Death ray tower<br>
+**[TAA]**<br>
 **[CCC]** Radiation tower<br>
 **[CCA]** Antimatter tower<br>
 **[CAA]**<br>
@@ -78,7 +78,22 @@ TODO
 **upgrade**: AA<br>
 Does little (or no) damage but teleports heroes back towards start.
 
+### Lightning tower
+**image**: none<br>
+**upgrade**: TTT<br>
+Fast rate of fire and can chain attack enemies. Also, does extra damage to flying heroes.
+
+### Missile tower
+**image**: none<br>
+**upgrade**: TTC<br>
+Shoots missiles that exploded upon impact with heroes dealing high damage over a large area.
+
+### Death ray tower
+**image**: none<br>
+**upgrade**: TCA<br>
+Shoots rays that deal a huge amount of damage, slow rate of fire.
+
 ### Radiation tower
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/5432424/1479970/89da9aac-4697-11e3-8a63-e017185de449.png)<br>
 **upgrade**: CCC<br>
-Insert description here...
+Create a radiation cloud that deals high damage and also some effect (to be determined).
