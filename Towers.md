@@ -91,7 +91,7 @@ Shoots missiles that exploded upon impact with heroes dealing high damage over a
 ### Death ray tower
 **image**: none<br>
 **upgrade**: TCA<br>
-Shoots rays that deal a huge amount of damage, slow rate of fire.
+Shoots a single beam which deals MASSIVE damage, slow rate of fire.
 
 ### Radiation tower
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/5432424/1479970/89da9aac-4697-11e3-8a63-e017185de449.png)<br>
