@@ -20,8 +20,8 @@ Rank 3 Towers:<br>
 **[TAA]**<br>
 **[CCC]** Radiation tower<br>
 **[CCA]** Antimatter tower<br>
-**[CAA]**<br>
-**[AAA]** 
+**[CAA]** Hypnosis tower<br>
+**[AAA]** Void tower
 
 ***
 
