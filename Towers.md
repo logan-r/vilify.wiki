@@ -59,7 +59,7 @@ Fires bullets and doesn't do much else.
 Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
 
 ### Laser tower
-**image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1487327/2928e006-4732-11e3-9e69-5003b2d3e037.png)<br>
+**image**: [prototype 1st draft - 1st option](https://f.cloud.github.com/assets/3229837/1487327/2928e006-4732-11e3-9e69-5003b2d3e037.png) or [prototype 1st draft - 2nd option](https://f.cloud.github.com/assets/5432424/1489011/89eaa3d8-4760-11e3-965e-ba73fa6bbfd7.png)<br>
 **upgrade**: TA<br>
 Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
 
@@ -77,3 +77,8 @@ TODO
 **image**: none<br>
 **upgrade**: AA<br>
 Does little (or no) damage but teleports heroes back towards start.
+
+### Radiation tower
+**image**: [prototype 1st draft](https://f.cloud.github.com/assets/5432424/1479970/89da9aac-4697-11e3-8a63-e017185de449.png)<br>
+**upgrade**: CCC<br>
+Insert description here...
