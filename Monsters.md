@@ -30,6 +30,22 @@ Rank 3 Monsters:<br>
 
 ***
 
+### Scrapyard Robot
+**image**: none<br>
+**level**: T<br>
+A robot build out of scrap metal.
+
+### Zombie
+**image**: none<br>
+**level**: C<br>
+High life and good damage but very, very slow.
+
+### Insectiod
+**image**: none<br>
+**level**: A<br>
+Fast but dies easily.
+
 ### UFO
-**upgrade**: TA<br>
+**image**: none<br>
+**level**: TA<br>
 Fast, flying, moderate damage, short range attack but very low life.
