@@ -66,7 +66,7 @@ Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor
 ### Ice tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: CC<br>
-Slow rate of attack, but [freezes](wiki/freeze) heroes.
+Slow rate of attack, but [freezes](Wiki/Freeze) heroes.
 
 ### Curse tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
