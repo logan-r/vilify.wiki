@@ -66,7 +66,7 @@ Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor
 ### Ice tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: CC<br>
-Freezes heroes. While frozen heroes can't move but take only a small portion of the damage they would normally take.
+Slow rate of attack, but [freezes](wiki/freeze) heroes.
 
 ### Curse tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
@@ -101,4 +101,4 @@ Create a radiation cloud that deals high damage and also some effect (to be dete
 ### Hypnosis tower
 **image**: none<br>
 **level**: CAA<br>
-A stronger version of the ice tower, hypnotised heroes take normal damage.
+A stronger version of the ice tower, hypnotized heroes take normal damage.
