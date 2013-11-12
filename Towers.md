@@ -54,7 +54,7 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 Fires bullets and doesn't do much else.
 
 ### Bomb tower
-**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
+**image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1518849/3bb02e16-4b45-11e3-8f48-a4ffbcf3cb06.png)<br>
 **upgrade**: TC<br>
 Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
 
@@ -64,7 +64,7 @@ Drops bombs that do high damage over a big area but the tower's rate-of-fire is 
 Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
 
 ### Ice tower
-**image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
+**image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1518994/b0ee01da-4b4a-11e3-8488-5b1a236780ff.png)<br>
 **upgrade**: CC<br>
 Slow rate of attack, but [freezes](Freeze) heroes.
 
