@@ -44,7 +44,7 @@ Fires bullets and doesn't do much else.
 Emits clouds of dust that do very, very little damage. Cloud slows heroes and invisible heroes become visible while in the dust cloud.
 
 ### Slime tower
-**image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1487685/86631fba-4738-11e3-833d-2874e91f3ca4.png)<br>
+**image**: [prototype 2st draft](https://f.cloud.github.com/assets/3229837/1518659/10ea7282-4b3f-11e3-89e2-e1db914eed47.png)<br>
 **upgrade**: A<br>
 Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
 
