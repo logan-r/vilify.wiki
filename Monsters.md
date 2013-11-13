@@ -19,8 +19,8 @@ Rank 3 Monsters:<br>
 **[TCA]**<br>
 **[TAA]**<br>
 **[CCC]** Mummy<br>
-**[CCA]** Demon<br>
-**[CAA]**<br>
+**[CCA]** Draugluin<br>
+**[CAA]** Demon<br>
 **[AAA]** Overlord
 
 ***
