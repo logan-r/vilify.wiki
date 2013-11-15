@@ -4,6 +4,7 @@
 * Freezar
 * Falcon
 * Inferno
+* The Glob
 * The Samurai
 * Chomefly
 * Djinn
