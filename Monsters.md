@@ -12,7 +12,7 @@ Rank 2 Monsters:<br>
 **[AA]** Shifter
 
 Rank 3 Monsters:<br>
-**[TTT]**<br>
+**[TTT]** Sentinel<br>
 **[TTC]** Talos<br>
 **[TTA]** Gravitron<br>
 **[TCC]**<br>
