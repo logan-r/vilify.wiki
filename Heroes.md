@@ -10,6 +10,7 @@
 * Djinn
 * Spynes
 * Electri-Fire
+* Humasoot (Soot Man)
 * The Tank
 * NEED MANY MANY MORE
 
