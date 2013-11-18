@@ -5,7 +5,7 @@ Rank 1 Monsters:<br>
 
 Rank 2 Monsters:<br>
 **[TT]** RoboGuard2000<br>
-**[TC]** <br>
+**[TC]** Cyborg<br>
 **[TA]** UFO<br>
 **[CC]** Abomination<br>
 **[CA]** Yeti<br>
