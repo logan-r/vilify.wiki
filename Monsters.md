@@ -6,7 +6,7 @@ Rank 1 Monsters:<br>
 Rank 2 Monsters:<br>
 **[TT]** RoboGuard2000<br>
 **[TC]** Cyborg<br>
-**[TA]** UFO<br>
+**[TA]** [UFO](UFO)<br>
 **[CC]** Abomination<br>
 **[CA]** Yeti<br>
 **[AA]** Shifter
@@ -44,8 +44,3 @@ High life and good damage but very, very slow.
 **image**: none<br>
 **level**: A<br>
 Fast but dies easily.
-
-### UFO
-**image**: none<br>
-**level**: TA<br>
-Fast, flying, moderate damage, short range attack but very low life.
