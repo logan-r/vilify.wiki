@@ -3,7 +3,7 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 ### Stats
 **level:** A
 
-### Image
+## Image
 #### Prototype: 2nd draft
 ![2nd draft](https://f.cloud.github.com/assets/3229837/1518659/10ea7282-4b3f-11e3-89e2-e1db914eed47.png)
 
