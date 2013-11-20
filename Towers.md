@@ -1,7 +1,7 @@
 Rank 1 Towers:<br>
 **[T]** Machine gun tower<br>
 **[C]** Dust tower<br>
-**[A]** Slime tower
+**[A]** [Slime tower](Slime-tower)
 
 Rank 2 Towers:<br>
 **[TT]** Gatling tower<br>
