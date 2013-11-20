@@ -2,6 +2,11 @@ Fast, nimble, flying, moderate damage, and even a short range attack but very lo
 
 ### Stats
 **level**: TA
+**attack type**: laser
+**flying**: true
+**speed**: fast
+**damage**: moderate
+**life**: low
 
 ## Image
 ### Prototype
