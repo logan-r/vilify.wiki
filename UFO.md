@@ -1,7 +1,7 @@
 Fast, nimble, flying, moderate damage, and even a short range attack but very low life.
 
 ### Stats
-**level**: AA
+**level**: TA
 
 ## Image
 ### Prototype
