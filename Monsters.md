@@ -1,14 +1,14 @@
 Rank 1 Monsters:<br>
-**[T]** Scrapyard Robot<br>
-**[C]** Zombie<br>
-**[A]** Insectoid
+**[T]** [Scrapyard Robot](scrapyard-robot)<br>
+**[C]** [Zombie](zombie)<br>
+**[A]** [Insectoid](insectoid)
 
 Rank 2 Monsters:<br>
 **[TT]** RoboGuard2000<br>
 **[TC]** Cyborg<br>
-**[TA]** [UFO](UFO)<br>
+**[TA]** [UFO](ufo)<br>
 **[CC]** Abomination<br>
-**[CA]** Yeti<br>
+**[CA]** [Yeti](yeti)<br>
 **[AA]** Shifter
 
 Rank 3 Monsters:<br>
@@ -27,20 +27,3 @@ Rank 3 Monsters:<br>
 
 ### Current Tower Data Format
     //TODO
-
-***
-
-### Scrapyard Robot
-**image**: none<br>
-**level**: T<br>
-A robot build out of scrap metal.
-
-### Zombie
-**image**: none<br>
-**level**: C<br>
-High life and good damage but very, very slow.
-
-### Insectiod
-**image**: none<br>
-**level**: A<br>
-Fast but dies easily.
