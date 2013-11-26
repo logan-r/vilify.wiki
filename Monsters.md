@@ -4,12 +4,12 @@ Rank 1 Monsters:<br>
 **[A]** [Insectoid](insectoid)
 
 Rank 2 Monsters:<br>
-**[TT]** RoboGuard2000<br>
+**[TT]** [RoboGuard2000](roboguard2000)<br>
 **[TC]** Cyborg<br>
 **[TA]** [UFO](ufo)<br>
-**[CC]** Abomination<br>
+**[CC]** [Abomination](abomination)<br>
 **[CA]** [Yeti](yeti)<br>
-**[AA]** Shifter
+**[AA]** [Shifter](shifter)
 
 Rank 3 Monsters:<br>
 **[TTT]** Sentinel 3.0<br>
