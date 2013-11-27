@@ -1,0 +1,1 @@
+Dazed heroes are stunned for a short amount of time and can't move. It's not all bad though, because they get to have duckies floating above their heads.
