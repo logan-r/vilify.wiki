@@ -12,13 +12,13 @@ Rank 2 Monsters:<br>
 **[AA]** [Shifter](shifter)
 
 Rank 3 Monsters:<br>
-**[TTT]** Sentinel 3.0<br>
-**[TTC]** Talos<br>
+**[TTT]** [Sentinel 3.0](sentinel-3.0)<br>
+**[TTC]** [Talos](talos)<br>
 **[TTA]** [Gravitron](gravitron)<br>
 **[TCC]**<br>
 **[TCA]**<br>
 **[TAA]**<br>
 **[CCC]** Mummy<br>
-**[CCA]** <br>
-**[CAA]** Demon<br>
+**[CCA]** Demon<br>
+**[CAA]** <br>
 **[AAA]** Overlord
