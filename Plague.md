@@ -1,4 +1,4 @@
-A robotic cloud of pure disease. Effects all its enemies with [sickness](sickness).
+A robotic cloud of pure disease. Infects all its enemies with [sickness](sickness).
 
 ### Stats
 **level**: TCC<br>
