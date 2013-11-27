@@ -1,4 +1,4 @@
-Slow but has a massive damage [explosion](explosion) attacks that can harm many heroes at once.
+Slow but has a massive damage [explosion](explosion) attacks that can harm many heroes at once. Also emits clouds of [dust](dust) around itself.
 
 ### Stats
 **level**: TTC<br>
