@@ -6,7 +6,7 @@ Slow but has a massive damage [explosion](explosion) attacks that can harm many 
 **flying**: false (but has an attack that can target flying enemies)<br>
 **speed**: low<br>
 **damage**: high<br>
-**attack speed**: high<br>
+**attack speed**: moderate<br>
 **life**: moderate
 
 ## Image
