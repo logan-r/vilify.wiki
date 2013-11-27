@@ -1,0 +1,15 @@
+Slow but has a massive damage [explosion](explosion) attacks that can harm many heroes at once.
+
+### Stats
+**level**: TTC<br>
+**attack type**: missile/fire cloud<br>
+**flying**: false (but has an attack that can target flying enemies)<br>
+**speed**: low<br>
+**damage**: high<br>
+**attack speed**: high<br>
+**life**: moderate
+
+## Image
+### Sketch
+#### 1st draft
+TODO
