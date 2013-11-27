@@ -2,7 +2,7 @@
 * Sidekick
 * Waterborg
 * Freezar
-* Falcon
+* [Falcon](falcon)
 * [Mincemeat](mincemeat)
 * Inferno
 * The Glob
@@ -14,13 +14,3 @@
 * Humasoot (Soot Man)
 * The Tank
 * NEED MANY MANY MORE
-
-***
-
-### Current Tower Data Format
-    //TODO
-
-***
-
-### Falcon
-Very low life and damage but is ultra fast and can fly.
