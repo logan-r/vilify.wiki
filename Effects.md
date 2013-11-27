@@ -1,14 +1,17 @@
+Attack types:
 * [Acid](acid)
 * [Curse](curse)
-* [Daze](daze)
 * [Dust](dust)
 * [Explosion](explosion)
 * [Freeze](freeze)
-* [Gravity](gravity)
 * [Hypnotize](hypnotize)
-* [Invisible](invisible)
 * [Lightning](lightning)
-* [Slow](slow)
 * [Sickness](sickness)
 * [Void](void)
+
+Effects:
+* [Daze](daze)
+* [Gravity](gravity)
+* [Invisible](invisible)
+* [Slow](slow)
 * [4d](4d)
