@@ -1,0 +1,1 @@
+Acid based attack cause extra damage to armor.
