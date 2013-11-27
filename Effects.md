@@ -6,6 +6,7 @@
 * [Freeze](freeze)
 * [Gravity](gravity)
 * [Hypnotize](hypnotize)
+* [Invisible](invisible)
 * [Lightning](lightning)
 * [Slow](slow)
 * [Sickness](sickness)
