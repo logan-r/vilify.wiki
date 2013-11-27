@@ -14,16 +14,11 @@ Rank 2 Monsters:<br>
 Rank 3 Monsters:<br>
 **[TTT]** Sentinel 3.0<br>
 **[TTC]** Talos<br>
-**[TTA]** Gravitron<br>
+**[TTA]** [Gravitron](gravitron)<br>
 **[TCC]**<br>
 **[TCA]**<br>
 **[TAA]**<br>
 **[CCC]** Mummy<br>
-**[CCA]** Draugluin<br>
+**[CCA]** <br>
 **[CAA]** Demon<br>
 **[AAA]** Overlord
-
-***
-
-### Current Tower Data Format
-    //TODO
