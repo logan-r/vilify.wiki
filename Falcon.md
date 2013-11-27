@@ -1,0 +1,1 @@
+A bird like hero that can fly really fast, but dies really easily.
