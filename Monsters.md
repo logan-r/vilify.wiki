@@ -15,10 +15,10 @@ Rank 3 Monsters:<br>
 **[TTT]** [Sentinel 3.0](sentinel-3.0)<br>
 **[TTC]** [Talos](talos)<br>
 **[TTA]** [Gravitron](gravitron)<br>
-**[TCC]** Plague<br>
+**[TCC]** [Plague](plague)<br>
 **[TCA]**<br>
 **[TAA]**<br>
-**[CCC]** Mummy<br>
-**[CCA]** Demon<br>
+**[CCC]** [Mummy](mummy)<br>
+**[CCA]** [Demon](demon)<br>
 **[CAA]** <br>
 **[AAA]** [Overlord](overlord)
