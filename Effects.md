@@ -1,6 +1,7 @@
-* Acid
-* Dust
-* Freeze
-* Hypnotize
-* Radiation
-* Teleport
+* [Acid](acid)
+* [Dust](dust)
+* [Explosion](explosion)
+* [Freeze](freeze)
+* [Hypnotize](hypnotize)
+* [Radiation](radiation)
+* [Teleport](teleport)
