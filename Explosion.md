@@ -1,0 +1,1 @@
+A fiery explosion that is spread out over an area and damages all heroes inside itself.
