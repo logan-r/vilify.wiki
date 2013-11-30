@@ -8,6 +8,19 @@ Slow but has a massive damage [explosion](explosion) attacks that can harm many 
 **damage**: high<br>
 **attack speed**: moderate<br>
 **life**: moderate
+**armor**: 20%<br>
+**[weight](weight)**: 7
+
+### Effects
+**[Acid](acid)**: weak<br>
+**[Curse](curse)**: normal<br>
+**[Dust](dust)**: completely resistant<br>
+**[Explosion](explosion)**: highly resistant<br>
+**[Freeze](freeze)**: very weak<br>
+**[Hypnotize](hypnotize)**: normal<br>
+**[Lightning](lightning)**: normal<br>
+**[Sickness](sickness)**: normal<br>
+**[Void](void)**: normal
 
 ## Image
 ### Sketch
