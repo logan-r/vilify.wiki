@@ -1,0 +1,1 @@
+Weight represent the weight of the monster. It is on a scale from 1 to 10, with 1 being the lightest and 10 being the heaviest. Different weight levels can have both positive and negative effects on a monster. For example, a weight 10 monster would be very resistant to [daze](daze) attacks, but would be very vulnerable to [gravity][gravity] increase attacks.
