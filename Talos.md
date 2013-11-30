@@ -7,7 +7,7 @@ Slow but has a massive damage [explosion](explosion) attacks that can harm many 
 **speed**: low<br>
 **damage**: high<br>
 **attack speed**: moderate<br>
-**life**: moderate
+**life**: moderate<br>
 **armor**: 20%<br>
 **[weight](weight)**: 7
 
