@@ -1,0 +1,1 @@
+Passes attack towers undetected. Are temporarily revealed to attack towers by dust tower's AoE cloud and are shown by a faint outline. Does not take damage from plain attack (gatling and machine gun, etc.) towers but is damaged by AoE (bomb) towers and affected by effect (freeze, poison, curse) towers.
