@@ -1,0 +1,1 @@
+Has a 10% chance to instakill any hero and a 60% chance of teleporting the hero into the next wave, but also has a 30% chance of failing and doing no damage. Teleportation does moderately low damage.
