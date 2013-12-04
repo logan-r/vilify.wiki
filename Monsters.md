@@ -5,7 +5,7 @@ Rank 1 Monsters:<br>
 
 Rank 2 Monsters:<br>
 **[TT]** [RoboGuard2000](roboguard2000)<br>
-**[TC]** Cyborg<br>
+**[TC]** [Cyborg](cyborg)<br>
 **[TA]** [UFO](ufo)<br>
 **[CC]** [Abomination](abomination)<br>
 **[CA]** [Yeti](yeti)<br>
