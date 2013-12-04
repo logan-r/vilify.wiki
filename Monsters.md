@@ -20,5 +20,5 @@ Rank 3 Monsters:<br>
 **[TAA]**<br>
 **[CCC]** [Mummy](mummy)<br>
 **[CCA]** [Demon](demon)<br>
-**[CAA]** Ghost<br>
+**[CAA]** [Ghost](ghost)<br>
 **[AAA]** [Overlord](overlord)
