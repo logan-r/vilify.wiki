@@ -41,64 +41,74 @@ Fires bullets and doesn't do much else.
 ### Dust tower
 **image**: none<br>
 **upgrade**: C<br>
-Emits clouds of dust that do very, very little damage. Cloud slows heroes and invisible heroes become visible while in the dust cloud.
-
-### Slime tower
+Emits clouds of dust which expose invisible heroes and reverts water-based heroes, but causes very little damage otherwise.
+### Acid tower
 **image**: [prototype 2st draft](https://f.cloud.github.com/assets/3229837/1518659/10ea7282-4b3f-11e3-89e2-e1db914eed47.png)<br>
 **upgrade**: A<br>
-Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
+Slow rate-of-fire but does a lot of damage for a tier 1 tower. Acid burns through armour and is a useful tower for the early stages. 
 
 ### Gatling tower (needs better name)
 **image**: none<br>
 **upgrade**: TT<br>
-Fires bullets and doesn't do much else.
+Fires (more) bullets but doesn't do much else.
 
 ### Bomb tower
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1518849/3bb02e16-4b45-11e3-8f48-a4ffbcf3cb06.png)<br>
 **upgrade**: TC<br>
-Drops bombs that do high damage over a big area but the tower's rate-of-fire is very slow.
+Drops bombs that do cause medium AoE damage but has a low rate of fire and is a slow-moving projectile.
 
 ### Laser tower
 **image**: [prototype 2st draft - 1st option](https://f.cloud.github.com/assets/3229837/1518590/d71eb498-4b3c-11e3-8b51-7d5ac359deee.png) or [prototype 1st draft - 2nd option](https://f.cloud.github.com/assets/5432424/1489011/89eaa3d8-4760-11e3-965e-ba73fa6bbfd7.png)<br>
 **upgrade**: TA<br>
-Low-ish damage, but an ultra fast rate-of-fire and can easily burn through armor.
+Low damage is made up for by high Rate of Fire and Armour-melting capabilities
 
 ### Ice tower
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/3229837/1518994/b0ee01da-4b4a-11e3-8488-5b1a236780ff.png)<br>
 **upgrade**: CC<br>
-Slow rate of attack, but [freezes](Freeze) heroes.
+Slow Rate of Fire and no damage, but [freezes](Freeze) heroes.
 
 ### Curse tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
 **upgrade**: CA<br>
-TODO
+Applies a curse, dealing DoT damage to all heroes within it's range as well as causing 50% more damage from all sources for afflicted heroes. Has the smallest range of any tower.
 
 ### Wormhole tower
 **image**: none<br>
 **upgrade**: AA<br>
-Does little (or no) damage but teleports heroes back towards start.
+Does little (or no) damage but can teleport heroes back towards start.
 
 ### Lightning tower
 **image**: none<br>
 **upgrade**: TTT<br>
-Fast rate of fire and can chain attack enemies. Also, does extra damage to flying heroes.
+Fast rate of fire and can chain attack enemies. Also does extra damage to flying heroes.
 
 ### Missile tower
 **image**: none<br>
 **upgrade**: TTC<br>
-Shoots missiles that exploded upon impact with heroes dealing high damage over a large area.
+Shoots missiles which explode upon impact with heroes causing a high damage AoE blast.
 
 ### Death ray tower
 **image**: none<br>
 **upgrade**: TCA<br>
-Shoots a single beam which deals MASSIVE damage, slow rate of fire.
+Shoots a slow-moving beam which devastates anything in its path.
 
 ### Radiation tower
 **image**: [prototype 1st draft](https://f.cloud.github.com/assets/5432424/1479970/89da9aac-4697-11e3-8a63-e017185de449.png)<br>
 **upgrade**: CCC<br>
-Create a radiation cloud that deals high damage and also some effect (to be determined).
+Create a radiation cloud that deals high damage and a 'radiation' DoT
+
+### Antimatter tower
+**image**: none<br>
+**upgrade**: CCA<br>
+Lays Antimatter bombs which explode and deal high damage when in contact with a hero. Maximum of 5 Antimatter bombs at any given time.
+
 
 ### Hypnosis tower
 **image**: none<br>
 **level**: CAA<br>
-A stronger version of the ice tower, hypnotized heroes take normal damage.
+A stronger version of the ice tower. Freezes heroes for longer and hypnotised heroes take normal damage from all sources.
+
+### Rift tower
+**image**: none<br>
+**level**: AAA<br>
+causes rifts which can instakill all heroes (And monsters) in range. Can be used once per wave.
