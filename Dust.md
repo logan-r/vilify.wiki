@@ -1,1 +1,1 @@
-Dust reveals invisible creatures, [slows](slow) them slightly, and causes a small amount of damage to armor over time.
+Dust reveals invisible creatures, [slows](slow) them slightly, and causes a small amount of damage ignoring armour over time.
