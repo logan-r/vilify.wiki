@@ -8,7 +8,7 @@
 * [Mincemeat](mincemeat)
 * Inferno
 * The Glob
-* [The Samurai](samurai)
+* [The Samurai](the-samurai)
 * Chomefly
 * Djinn
 * Spynes
