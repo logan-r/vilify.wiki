@@ -1,0 +1,1 @@
+A bunch of samurai from imperial Japan. No-one knows how they got here, but they still retain a deadly edge in combat.
