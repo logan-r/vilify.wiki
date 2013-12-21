@@ -1,0 +1,1 @@
+An ancient and mysterious force which applies a DoT to an afflicted hero, while healing and buffing all nearby monsters.
