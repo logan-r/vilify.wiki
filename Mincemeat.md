@@ -1,1 +1,1 @@
-Mincemeat used to be a butcher, now he is a super hero.
+Mincemeat was once a butcher, but became a superhero. A crazy, axe-wielding superhero.
