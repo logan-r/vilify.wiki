@@ -1,0 +1,1 @@
+A special attack type, based on the hero's weight. The higher a hero's weight, the more damage and slowness is applied.
