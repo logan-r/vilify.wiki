@@ -1,5 +1,4 @@
-The ultimate combat machine. The Sentinel 3.0 is almost indestructible on the ground but can't do any form of flying combat.
-
+The ultimate combat machine. The Sentinel 3.0 is almost indestructible on the ground but is weak against flyers.
 ### Stats
 **level**: TTT<br>
 **attack type**: ?<br>
