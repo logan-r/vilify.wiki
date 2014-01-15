@@ -2,4 +2,4 @@ List your GITHUB usernamename below to be added to the project collaborators or 
 John Bloggs (tester)
 This says that your github name is john bloggs and you would like to be added as a tester.
 
-App: apeggs2000 (collaborator/tester)
+App: apeggs2000 (collaborator/tester) - I would like to join, if possible!
