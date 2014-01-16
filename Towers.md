@@ -12,7 +12,7 @@ Rank 2 Towers:<br>
 **[AA]** Wormhole tower
 
 Rank 3 Towers:<br>
-**[TTT]** Lightning tower<br>
+**[TTT]** [Lightning Tower](https://github.com/HTML5-Games/vilify/wiki/Lightning-Tower)<br>
 **[TTC]** Missile tower<br>
 **[TTA]**<br>
 **[TCC]** Plasma tower<br>
