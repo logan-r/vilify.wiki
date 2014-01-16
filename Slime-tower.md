@@ -12,8 +12,3 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 
 #### Sketch
 ![sketch](https://f.cloud.github.com/assets/3229837/1584413/c9d60a4a-520b-11e3-9d43-a4497b143c16.jpg)
-
-Edit by Alex: Here is my picture for the slime tower:
-
-![Slime Tower](https://raw2.github.com/HTML5-Games/vilify/master/images/towers/SlimeTower-Vilify.png)
-sRy that rendered really big.
