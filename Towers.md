@@ -78,7 +78,7 @@ Applies a curse, dealing DoT damage to all heroes within it's range as well as c
 Does little (or no) damage but can teleport heroes back towards start.
 
 ### Lightning tower
-**image**: ![Prototype #1](https://raw2.github.com/HTML5-Games/vilify/master/images/towers/LightningTower-Vilify.png)<br>
+**image**: [Prototype #1](https://github.com/HTML5-Games/vilify/blob/master/images/towers/LightningTower-Vilify.png)<br>
 **upgrade**: TTT<br>
 Fast rate of fire and can chain attack enemies. Also does extra damage to flying heroes.
 
