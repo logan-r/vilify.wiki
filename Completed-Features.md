@@ -1,0 +1,1 @@
+Ok, below a list of features should be added and updated whenever new features are added so that it's easier to keep track of everything.
