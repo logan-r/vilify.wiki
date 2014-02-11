@@ -2,4 +2,3 @@ List your GITHUB username below to be added to the project collaborators or test
 John Bloggs (tester)
 This says that your GitHub name is john bloggs and you would like to be added as a tester.
 
-zer0shadow123
