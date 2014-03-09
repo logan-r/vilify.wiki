@@ -1,0 +1,1 @@
+Your generic, run-of-the mill government agent. Holds a position somewhere between cannon fodder and the mold at the back of the fridge.
