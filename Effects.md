@@ -1,15 +1,27 @@
-Attack types:
-* [Acid](acid)
-* [Curse](curse)
-* [Dust](dust)
+## Attacks
+
+Fire:
 * [Explosion](explosion)
+
+Water/Ice:
 * [Freeze](freeze)
-* [Hypnotize](hypnotize)
+
+Storm:
 * [Lightning](lightning)
-* [Sickness](sickness)
+* [Dust](dust)
+
+Darkness:
+* [Curse](curse)
 * [Void](void)
 
-Effects:
+Light:
+* [Hypnotize](hypnotize)
+
+Plague:
+* [Acid](acid)
+* [Sickness](sickness)
+
+To be categorized:
 * [Daze](daze)
 * [Gravity](gravity)
 * [Invisible](invisible)
