@@ -1,25 +1,27 @@
-Fire:
+[TODO: intro to effects and what they are/do]
+
+#### Fire
 * [Explosion](explosion)
 
-Water/Ice:
+#### Water/Ice
 * [Freeze](freeze)
 
-Storm:
+#### Storm:
 * [Lightning](lightning)
 * [Dust](dust)
 
-Darkness:
+#### Darkness
 * [Curse](curse)
 * [Void](void)
 
-Light:
+#### Light
 * [Hypnotize](hypnotize)
 
-Plague:
+#### Plague
 * [Acid](acid)
 * [Sickness](sickness)
 
-To be categorized:
+#### To be categorized
 * [Daze](daze)
 * [Gravity](gravity)
 * [Invisible](invisible)
