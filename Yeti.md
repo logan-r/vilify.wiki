@@ -2,14 +2,30 @@ Big and powerful, the yeti can [freeze](freeze) many heroes at once or deliver a
 
 ### Stats
 **level**: CC<br>
-**attack type**: punch/freeze<br>
 **flying**: false<br>
 **speed**: moderate<br>
-**damage**: high<br>
-**attack speed**: low<br>
 **life**: high<br>
 **armor**: none<br>
 **[weight](weight)**: 9
+
+### Attacks
+**Punch**<br>
+*A heavy punch that deals massive damage*<br>
+**type**: melee; 1 target
+**damage**: high<br>
+**attack speed**: low<br>
+**cooldown**: none<br>
+**effects**: [daze](daze) (small chance)<br>
+**element**: none<br>
+<br>
+**Freeze**<br>
+*The yeti envokes the power of the frozen lands to freeze its enemies*<br>
+**type**: every target within x feet of yeti<br>
+**damage**: low<br>
+**attack speed**: medium<br>
+**cooldown**: medium/high<br>
+**effects**: [freeze](freeze) (high chance)<br>
+**element**: [water](water)<br>
 
 ### Elements
 **[Fire](fire)**: weak<br>
