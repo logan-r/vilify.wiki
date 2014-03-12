@@ -3,6 +3,16 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 ### Stats
 **level:** A
 
+### Attacks
+**Slime bullet**<br>
+*A slimy bullet coated in acid that can burn through armor*<br>
+**type**: bullet<br>
+**damage**: high<br>
+**attack speed**: low<br>
+**cooldown**: none<br>
+**effects**: [acid](acid) (low chance)<br>
+**element**: [plague](plague)<br>
+
 ## Image
 #### Prototype: 2nd draft
 ![2nd draft](https://f.cloud.github.com/assets/3229837/1518659/10ea7282-4b3f-11e3-89e2-e1db914eed47.png)
