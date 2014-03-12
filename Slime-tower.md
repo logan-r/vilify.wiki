@@ -1,7 +1,9 @@
 Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The slime is acidic so this tower is especially good against armor.
 
 ### Stats
-**level:** A
+**level:** A<br>
+**range**: none<br>
+**aim**: none
 
 ### Attacks
 **Slime bullet**<br>
@@ -11,7 +13,7 @@ Slow rate-of-fire but does a lot of damage (at least for a rank 1 tower). The sl
 **attack speed**: low<br>
 **cooldown**: none<br>
 **effects**: [acid](acid) (low chance)<br>
-**element**: [plague](plague)<br>
+**element**: [plague](plague)
 
 ## Image
 #### Prototype: 2nd draft
