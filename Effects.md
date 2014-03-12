@@ -21,9 +21,13 @@
 * [Acid](acid)
 * [Sickness](sickness)
 
-#### To be categorized
+#### No category
 * [Daze](daze)
-* [Gravity](gravity)
-* [Invisible](invisible)
 * [Slow](slow)
+
+#### Non-aggressive
+* [Invisible](invisible)
 * [4d](4d)
+
+#### To be categorized
+* [Gravity](gravity)
