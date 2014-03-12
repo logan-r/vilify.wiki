@@ -1,5 +1,3 @@
-## Attacks
-
 Fire:
 * [Explosion](explosion)
 
