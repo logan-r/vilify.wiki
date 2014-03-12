@@ -11,7 +11,7 @@ Big and powerful, the yeti can [freeze](freeze) many heroes at once or deliver a
 ### Attacks
 **Punch**<br>
 *A heavy punch that deals massive damage*<br>
-**type**: melee; 1 target
+**type**: melee; 1 target<br>
 **damage**: high<br>
 **attack speed**: low<br>
 **cooldown**: none<br>
