@@ -11,16 +11,12 @@ Big and powerful, the yeti can [freeze](freeze) many heroes at once or deliver a
 **armor**: none<br>
 **[weight](weight)**: 9
 
-### Effects
-**[Acid](acid)**: normal<br>
-**[Curse](curse)**: normal<br>
-**[Dust](dust)**: normal<br>
-**[Explosion](explosion)**: weak<br>
-**[Freeze](freeze)**: highly resistant<br>
-**[Hypnotize](hypnotize)**: normal<br>
-**[Lightning](lightning)**: normal<br>
-**[Sickness](sickness)**: normal<br>
-**[Void](void)**: normal
+### Elements
+**[Fire](fire)**: weak<br>
+**[Water](water)**: highly resistant<br>
+**[Plague](plague)**: normal<br>
+**[Darkness](darkness)**: normal<br>
+**[Light](light)**: normal
 
 ## Image
 ### Sketch
