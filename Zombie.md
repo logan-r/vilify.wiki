@@ -2,12 +2,21 @@ Very slow but high damage.
 
 ### Stats
 **level**: C<br>
-**attack type**: ?<br>
 **flying**: false<br>
 **speed**: low<br>
+**life**: high<br>
+**armor**: none<br>
+**[weight](weight)**: 3
+
+### Attacks
+**Bite/Smash**<br>
+*TODO: description*<br>
+**type**: melee; 1 target<br>
 **damage**: high<br>
 **attack speed**: low<br>
-**life**: high
+**cooldown**: none<br>
+**effects**: [sickness](sickness) (small chance)<br>
+**element**: plague<br>
 
 ## Image
 ### Sketch
