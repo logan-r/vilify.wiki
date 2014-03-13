@@ -2,12 +2,28 @@ Fast, nimble, flying, moderate damage, and even a short range attack but very lo
 
 ### Stats
 **level**: TA<br>
-**attack type**: laser<br>
 **flying**: true<br>
 **speed**: fast<br>
+**life**: low<br>
+**armor**: none/low<br>
+**[weight](weight)**: 2/3
+
+### Attacks
+**Laser**<br>
+*A laser beam*<br>
+**type**: ranged; 1 target a short distance away<br>
 **damage**: moderate<br>
 **attack speed**: moderate<br>
-**life**: low
+**cooldown**: none<br>
+**effects**: none<br>
+**element**: light<br>
+
+### Elements
+**[Fire](fire)**: normal<br>
+**[Water](water)**: normal<br>
+**[Plague](plague)**: normal<br>
+**[Darkness](darkness)**: normal<br>
+**[Light](light)**: normal
 
 ## Image
 ### Sketch
