@@ -1,0 +1,1 @@
+Your generic wannabe superhero. Difficult to distinguish from cosplayers at a con.
