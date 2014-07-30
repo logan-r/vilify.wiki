@@ -1,5 +1,5 @@
 * [Agent](Agent)
-* Sidekick
+* [Sidekick](Sidekick)
 * Waterborg
 * [Marathon](marathon)
 * Freezar
