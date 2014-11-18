@@ -2,7 +2,7 @@ Possibly give better name?
 
 Doesn't really do anything special (but don't tell it that).
 
-![Image](https://www.dropbox.com/s/901wbs7e3tvp9jy/minion_stance0001.png?dl=0)
+![Image](https://photos-4.dropbox.com/t/1/AAA9r3D_rCGVj2kefZiSLad5Ha8m8Y0qQJJouQuF7aWL2Q/12/104709360/png/32x32/3/_/1/2/minion_stance0001.png/FUyDtKdFG8wq6IO5aaoZcxtjJB_niLKj7fydjVpMnBY?size=1024x768)
 *public domain art by (MindChamber)[http://opengameart.org/content/pink-knight-assets]
 
 
