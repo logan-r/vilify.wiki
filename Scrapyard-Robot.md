@@ -2,6 +2,10 @@ Possibly give better name?
 
 Doesn't really do anything special (but don't tell it that).
 
+![Image](https://www.dropbox.com/s/901wbs7e3tvp9jy/minion_stance0001.png?dl=0)
+*public domain art by (MindChamber)[http://opengameart.org/content/pink-knight-assets]
+
+
 ### Stats
 **level**: T<br>
 **attack type**: ?<br>
