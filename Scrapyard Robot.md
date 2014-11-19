@@ -6,7 +6,7 @@ Doesn't really do anything special (but don't tell it that).
 
 ## Stats
 **level**: T<br>
-**attack type**: ?<br>
+**attack type**: none<br>
 **flying**: false<br>
 **speed**: moderate<br>
 **damage**: moderate<br>
