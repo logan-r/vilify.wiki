@@ -12,7 +12,7 @@ If you don't know what a tower defense game is, read [wikipedia.org/wiki/Tower_d
 
 
 **Objective:**<br>
-Don't let the Super Heroes get to your doomsday device or they will destroy it! (and you lose)
+Your doomsday device is set to go off in 10 minutes! Don't let the Super Heroes get to your doomsday device or they will destroy it! (and you lose).
 
 **Interface:**<br>
 ![plan](https://f.cloud.github.com/assets/3229837/1468746/0b5cb3cc-4598-11e3-9602-78014bb6aaea.png)
