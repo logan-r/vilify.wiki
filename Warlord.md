@@ -1,6 +1,6 @@
-![Image](http://imgur.com/XR0gXnd)
+![Image](http://i.imgur.com/XR0gXnd)
 <br>
-*public domain art by [MindChamber](http://opengameart.org/content/red-baron-sprite)*
+*[CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) licensed art by [MindChamber](http://opengameart.org/content/red-baron-sprite)*
 
 ## Stats
 **level:** AAA
