@@ -4,11 +4,8 @@ Rank 1 Monsters:<br>
 **[A]** [Alien Invader](invader)
 
 Rank 2 Monsters:<br>
-**[TT]** [sentinel 3.0](sentinel3)<br>
-**[TC]** ?<br>
-**[TA]** [Cyborg](cyborg)<br>
+**[TT]** [Sentinel 3.0](cyborg)<br>
 **[CC]** [Werewolf](werewolf)<br>
-**[CA]** [Yeti](yeti)<br>
 **[AA]** [Alien Wraith](wraith)
 
 Rank 3 Monsters:<br>
