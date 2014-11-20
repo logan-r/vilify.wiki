@@ -1,4 +1,4 @@
-![Image](http://i.imgur.com/7naZf98.png)
+![Image](http://i.imgur.com/GpeZgLy.png)
 <br>
 *[CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) licensed art by [MindChamber](http://opengameart.org/content/defector)*
 
