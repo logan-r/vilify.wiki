@@ -10,5 +10,5 @@ Rank 2 Monsters:<br>
 
 Rank 3 Monsters:<br>
 **[TTT]** [Talos](talos)<br>
-**[CCC]** ?<br>
+**[CCC]** [Hornet](hornet)<br>
 **[AAA]** [Alien Warlord](warlord)
