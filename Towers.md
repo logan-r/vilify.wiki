@@ -1,6 +1,6 @@
 ## Towers We're Using
 
-**[T]** Basic Tower/Bullet Tower/Gatling Tower<br>
+**[T]** Basic(/Bullet/Gatling) Tower<br>
 **[C]** Slime Tower<br>
 **[A]** Energy Tower<br>
 **[TT]** Missile Tower<br>
@@ -9,6 +9,38 @@
 **[TTT]** Tesla Tower<br>
 **[CCC]** Radiation Tower<br>
 **[AAA]** Wormhole Tower
+
+**Basic Tower**<br>
+Name says it all. Fire bullets - average rate of fire, average damage, no effects, etc.<br>
+*Fire a bullet projectile. Takes a normal amount of time to reach ground.*
+
+**Slime Tower**<br>
+Low damage, slows heroes
+*Releases a glob of slime as a projectile. Slow.*
+
+**Energy Tower**<br>
+High damage (at least for a rank 1 tower), low rate of fire.
+*Fires a small ball of energy. Fast.*
+
+**Missile Tower**<br>
+Like the basic tower, but with higher damage and small AoE damage. Also missiles can follow targets.<br>
+*Releases a missile. Missile can go slightly off course to follow enemy. Normal.*
+
+**Dazing Tower**<br>
+Releases clouds of case that daze enemies.<br>
+*Dust ball that falls to ground and explodes into cloud. Slow/normal*
+
+**Curse Tower**<br>
+Makes heroes much more vulnerable to monsters attacks, but no direct damage.
+
+**Tesla Tower**<br>
+With a fast rate of fire and decent damage, this tower fires a bolt of lighting that damages every target it hit between it and the ground.
+
+**Radiation Tower**<br>
+Very low rate of fire but creates a cloud of radiation with high damage and AoE.
+
+**Wormhole Tower**<br>
+Opens up wormholes that suck nearby heroes in and transport them back toward the lab entrance.
 
 ---
 
