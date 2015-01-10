@@ -1,37 +1,36 @@
-Rank 1 Towers:<br>
-**[T]** Machine gun tower<br>
-**[C]** Dust tower<br>
-**[A]** [Slime tower](Slime-tower)
+## Towers We're Using
 
-Rank 2 Towers:<br>
-**[TT]** Gatling tower<br>
-**[TC]** Bomb tower<br>
-**[TA]** Laser tower<br>
-**[CC]** Ice tower<br>
-**[CA]** Curse tower<br>
-**[AA]** Wormhole tower
+**[T]** Basic Tower/Bullet Tower/Gatling Tower<br>
+**[C]** Slime Tower<br>
+**[A]** Energy Tower<br>
+**[TT]** Missile Tower<br>
+**[CC]** Dazing Tower<br>
+**[AA]** Curse Tower<br>
+**[TTT]** Tesla Tower<br>
+**[CCC]** Radiation Tower<br>
+**[AAA]** Wormhole Tower
 
-Rank 3 Towers:<br>
-**[TTT]** [Lightning Tower](https://github.com/HTML5-Games/vilify/wiki/Lightning-Tower)<br>
-**[TTC]** Missile tower<br>
-**[TTA]**<br>
-**[TCC]** Plasma tower<br>
-**[TCA]** Death ray tower<br>
-**[TAA]**<br>
-**[CCC]** Radiation tower<br>
-**[CCA]** Antimatter tower<br>
-**[CAA]** Hypnosis tower<br>
-**[AAA]** Void tower
+---
 
-***
+## Tower Ideas
 
-### Current Tower Data Format
-    upgrade(string) : {
-        "name": name(string),
-        "image": url(string)
-    }
-
-***
+- Machine gun tower
+- Dust tower
+- [Slime tower](Slime-tower)
+- Gatling tower
+- Bomb tower
+- Laser tower
+- Ice tower
+- Curse tower
+- Wormhole tower
+- [Lightning Tower](https://github.com/HTML5-Games/vilify/wiki/Lightning-Tower)
+- Missile tower
+- Plasma tower
+- Death ray tower
+- Radiation tower
+- Antimatter tower
+- Hypnosis tower
+- Void tower
 
 ### Machine gun tower
 **image**: [rough sketch](https://f.cloud.github.com/assets/3229837/1478057/32679972-4666-11e3-951e-966b3b696bb0.jpg)<br>
