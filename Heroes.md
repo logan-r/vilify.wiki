@@ -4,7 +4,7 @@
 Average stats
 
 **Tank**<br>
-Low speed, high life, high damage
+Low speed, high life, high damage, can't attack flying monsters
 
 **Jet**<br>
 Flying and very fast, but very very low life
