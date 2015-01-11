@@ -4,7 +4,7 @@
 **[C]** Slime Tower<br>
 **[A]** Energy Tower<br>
 **[TT]** Missile Tower<br>
-**[CC]** Dazing Tower<br>
+**[CC]** Tornado Tower<br>
 **[AA]** Curse Tower<br>
 **[TTT]** Tesla Tower<br>
 **[CCC]** Radiation Tower<br>
