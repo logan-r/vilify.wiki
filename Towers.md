@@ -1,9 +1,9 @@
 ## Towers We're Using
 
-**[T]** Basic(/Bullet/Gatling) Tower<br>
+**[T]** Missile Tower<br>
 **[C]** Slime Tower<br>
 **[A]** Energy Tower<br>
-**[TT]** Missile Tower<br>
+**[TT]** Flame Tower<br>
 **[CC]** Tornado Tower<br>
 **[AA]** Curse Tower<br>
 **[TTT]** Tesla Tower<br>
