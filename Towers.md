@@ -10,9 +10,9 @@
 **[CCC]** Radiation Tower<br>
 **[AAA]** Wormhole Tower
 
-**Basic Tower**<br>
-Name says it all. Fire bullets - average rate of fire, average damage, no effects, etc.<br>
-*Fire a bullet projectile. Takes a normal amount of time to reach ground.*
+**Missile Tower**<br>
+Basic tower. Fires missiles - average rate of fire, average damage, no effects, etc.<br>
+*Fire a missile projectile. Takes a normal amount of time to reach ground.*
 
 **Slime Tower**<br>
 Low damage, slows heroes
@@ -22,12 +22,12 @@ Low damage, slows heroes
 High damage (at least for a rank 1 tower), low rate of fire.
 *Fires a small ball of energy. Fast.*
 
-**Missile Tower**<br>
-Like the basic tower, but with higher damage and small AoE damage. Also missiles can follow targets.<br>
+**Bomb/Flame Tower**<br>
+High, but very concentrated damage<br>
 *Releases a missile. Missile can go slightly off course to follow enemy. Normal.*
 
-**Dazing Tower**<br>
-Releases clouds of case that daze enemies.<br>
+**Tornado Tower**<br>
+Low damage, but effects a big area. Either flings heroes backwards or dazes them or something.<br>
 *Dust ball that falls to ground and explodes into cloud. Slow/normal*
 
 **Curse Tower**<br>
