@@ -11,35 +11,63 @@
 **[AAA]** Wormhole Tower
 
 **Missile Tower**<br>
-Basic tower. Fires missiles - average rate of fire, average damage, no effects, etc.<br>
-*Fire a missile projectile. Takes a normal amount of time to reach ground.*
+damage: medium<br>
+attack rate: medium<br>
+projectile type: bomb<br>
+AoE: medium/large
 
 **Slime Tower**<br>
-Low damage, slows heroes
-*Releases a glob of slime as a projectile. Slow.*
+damage: none/low<br>
+attack rate: ?<br>
+projectile type: bullet<br>
+AoE: none<br>
+Slows the hero it hits by some yet-undecided percent.
 
 **Energy Tower**<br>
-High damage (at least for a rank 1 tower), low rate of fire.
-*Fires a small ball of energy. Fast.*
+damage: high (for a rank 1 tower at least)<br>
+attack rate: low<br>
+projectile type: bomb<br>
+AoE: low/medium
 
 **Bomb/Flame Tower**<br>
-High, but very concentrated damage<br>
-*Releases a missile. Missile can go slightly off course to follow enemy. Normal.*
+damage: high<br>
+attack rate: low/medium<br>
+projectile type: bomb/bullet<br>
+AoE: none/low
 
 **Tornado Tower**<br>
+damage: none<br>
+attack rate: ?<br>
+projectile type: bomb/?<br>
+AoE: medium/large<br>
 Low damage, but effects a big area. Either flings heroes backwards or dazes them or something.<br>
 *Dust ball that falls to ground and explodes into cloud. Slow/normal*
 
 **Curse Tower**<br>
-Makes heroes much more vulnerable to monsters attacks, but no direct damage.
+damage: none<br>
+attack rate: ?<br>
+projectile type: ?<br>
+AoE: ?<br>
+Makes heroes more vulnerable to monsters attacks, but no direct damage.
 
 **Tesla Tower**<br>
+damage: medium<br>
+attack rate: fast<br>
+projectile type: ray<br>
 With a fast rate of fire and decent damage, this tower fires a bolt of lighting that damages every target it hit between it and the ground.
 
 **Radiation Tower**<br>
+damage: high<br>
+attack rate: slow<br>
+projectile type: bomb<br>
+AoE: ?<br>
 Very low rate of fire but creates a cloud of radiation with high damage and AoE.
 
 **Wormhole Tower**<br>
+damage: none/low<br>
+attack rate: ?<br>
+projectile type: ?<br>
+AoE: ?<br>
 Opens up wormholes that suck nearby heroes in and transport them back toward the lab entrance.
 
 ---
