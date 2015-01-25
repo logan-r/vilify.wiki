@@ -13,11 +13,11 @@ Rank 3 Monsters:<br>
 **[CCC]** Werewolf<br>
 **[AAA]** Overlord
 
-**Scrapyard Robot**
+**Scrapyard Robot**<br>
 Basic Unit
 
-**Hornet**
+**Hornet**<br>
 Flying
 
-**Exterminator**
+**Exterminator**<br>
 Low damage, but range attack
