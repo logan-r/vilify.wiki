@@ -1,15 +1,21 @@
 ## Towers We're Using
 
+Rank 1 Towers:<br>
 **[T]** Missile Tower<br>
 **[C]** Slime Tower<br>
-**[A]** Energy Tower<br>
+**[A]** Energy Tower
+
+Rank 2 Towers:<br>
 **[TT]** Flame Tower<br>
 **[CC]** Tornado Tower<br>
-**[AA]** Curse Tower<br>
+**[AA]** Curse Tower
+
+Rank 3 Towers:<br>
 **[TTT]** Tesla Tower<br>
 **[CCC]** Radiation Tower<br>
 **[AAA]** Wormhole Tower
 
+## Tower Descriptions
 **Missile Tower**<br>
 damage: medium<br>
 attack rate: medium<br>
@@ -34,6 +40,7 @@ damage: high<br>
 attack rate: low/medium<br>
 projectile type: bomb/bullet<br>
 AoE: none/low
+High - but concentrated - damage.
 
 **Tornado Tower**<br>
 damage: none<br>
@@ -68,7 +75,7 @@ damage: none/low<br>
 attack rate: ?<br>
 projectile type: ?<br>
 AoE: ?<br>
-Opens up wormholes that suck nearby heroes in and transport them back toward the lab entrance.
+Opens up wormholes that suck nearby heroes in and transport them back towards the lab entrance.
 
 ---
 
