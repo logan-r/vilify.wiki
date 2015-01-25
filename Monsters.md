@@ -12,3 +12,12 @@ Rank 3 Monsters:<br>
 **[TTT]** Talos<br>
 **[CCC]** Werewolf<br>
 **[AAA]** Overlord
+
+**Scrapyard Robot**
+Basic Unit
+
+**Hornet**
+Flying
+
+**Exterminator**
+Low damage, but range attack
