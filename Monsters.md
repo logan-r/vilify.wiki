@@ -1,17 +1,17 @@
 Rank 1 Monsters:<br>
-**[T]** Scrapyard Robot<br>
-**[C]** Hornet<br>
-**[A]** Invader
+**[A]** Scrapyard Robot<br>
+**[B]** Hornet<br>
+**[C]** Invader
 
 Rank 2 Monsters:<br>
-**[TT]** Sentinel<br>
-**[CC]** Death Knight<br>
-**[AA]** Exterminator
+**[A]** Sentinel<br>
+**[B]** Death Knight (replace?)<br>
+**[C]** Exterminator
 
 Rank 3 Monsters:<br>
-**[TTT]** Talos<br>
-**[CCC]** Werewolf<br>
-**[AAA]** Overlord
+**[A]** Talos<br>
+**[B]** Werewolf<br>
+**[C]** Overlord
 
 ## Monster Descriptions
 
