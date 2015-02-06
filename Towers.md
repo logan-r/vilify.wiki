@@ -1,19 +1,19 @@
 ## Towers We're Using
 
 Rank 1 Towers:<br>
-**[T]** Missile Tower<br>
-**[C]** Slime Tower<br>
-**[A]** Energy Tower
+**A]** Missile Tower<br>
+**B]** Energy Tower<br>
+**C]** Plague Tower
 
 Rank 2 Towers:<br>
-**[TT]** Flame Tower<br>
-**[CC]** Tornado Tower<br>
-**[AA]** Curse Tower
+**A]** Flame Tower<br>
+**B]** Tornado Tower<br>
+**C]** Curse Tower
 
 Rank 3 Towers:<br>
-**[TTT]** Tesla Tower<br>
-**[CCC]** Radiation Tower<br>
-**[AAA]** Wormhole Tower
+**A]** Radiation Tower<br>
+**B]** Tesla Tower<br>
+**C]** Wormhole Tower
 
 ## Tower Descriptions
 **Missile Tower**<br>
@@ -22,7 +22,7 @@ attack rate: medium<br>
 projectile type: bomb<br>
 AoE: medium/large
 
-**Slime Tower**<br>
+**Plague Tower**<br>
 damage: none/low<br>
 attack rate: ?<br>
 projectile type: bullet<br>
