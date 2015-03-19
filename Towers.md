@@ -1,94 +1,56 @@
 ## Towers We're Using
 
 Rank 1 Towers:<br>
-**A]** Missile Tower<br>
-**B]** Energy Tower<br>
-**C]** Plague Tower
+**[A]** Ballistic Tower<br>
+**[B]** Lightning Tower<br>
+**[C]** Sludge Tower
 
 Rank 2 Towers:<br>
-**A]** Flame Tower<br>
-**B]** Tornado Tower<br>
-**C]** Curse Tower
+**[A]** Bomb Tower<br>
+**[B]** Tornado Tower<br>
+**[C]** Curse Tower
 
 Rank 3 Towers:<br>
-**A]** Radiation Tower<br>
-**B]** Tesla Tower<br>
-**C]** Wormhole Tower
+**[A]** Missile Tower<br>
+**[B]** Tesla Tower<br>
+**[C]** Rift Tower
 
 ## Tower Descriptions
-**Missile Tower**<br>
-damage: medium<br>
-attack rate: medium<br>
-projectile type: bomb<br>
-AoE: medium/large
+**Ballistic Tower**<br>
+Average everything. No special abilities.
 
-**Plague Tower**<br>
-damage: none/low<br>
-attack rate: ?<br>
-projectile type: bullet<br>
-AoE: none<br>
-Slows the hero it hits by some yet-undecided percent.
+**Lighting Tower**<br>
+Fast but below average damage.
 
-**Energy Tower**<br>
-damage: high (for a rank 1 tower at least)<br>
-attack rate: low<br>
-projectile type: bomb<br>
-AoE: low/medium
+**Sludge Tower**<br>
+Fires magic sludge that slows heroes.
 
-**Bomb/Flame Tower**<br>
-damage: high<br>
-attack rate: low/medium<br>
-projectile type: bomb/bullet<br>
-AoE: none/low
+**Bomb Tower**<br>
 High - but concentrated - damage.
 
 **Tornado Tower**<br>
-damage: none<br>
-attack rate: ?<br>
-projectile type: bomb/?<br>
-AoE: medium/large<br>
-Low damage, but effects a big area. Either flings heroes backwards or dazes them or something.<br>
-*Dust ball that falls to ground and explodes into cloud. Slow/normal*
+Low damage over a large area.
 
 **Curse Tower**<br>
-damage: none<br>
-attack rate: ?<br>
-projectile type: ?<br>
-AoE: ?<br>
-Makes heroes more vulnerable to monsters attacks, but no direct damage.
+Makes heroes more vulnerable to attacks from monsters.
+
+**Missile Tower**<br>
+High damage, high area, decent rate of fire.
 
 **Tesla Tower**<br>
-damage: medium<br>
-attack rate: fast<br>
-projectile type: ray<br>
-With a fast rate of fire and decent damage, this tower fires a bolt of lighting that damages every target it hit between it and the ground.
+Like lightning tower, but with an extremely high rate of fire.
 
-**Radiation Tower**<br>
-damage: high<br>
-attack rate: slow<br>
-projectile type: bomb<br>
-AoE: ?<br>
-Very low rate of fire but creates a cloud of radiation with high damage and AoE.
-
-**Wormhole Tower**<br>
-damage: none/low<br>
-attack rate: ?<br>
-projectile type: ?<br>
-AoE: ?<br>
-Opens up wormholes that suck nearby heroes in and transport them back towards the lab entrance.
+**Rift Tower**<br>
+Opens a rift in the spacetime continuum, sending heroes back to the entrance of the lab.
 
 ## Tower Ideas
 - Machine gun tower
 - Dust tower
-- [Slime tower](Slime-tower)
+- Slime tower
 - Gatling tower
-- Bomb tower
 - Laser tower
 - Ice tower
-- Curse tower
 - Wormhole tower
-- [Lightning Tower](https://github.com/HTML5-Games/vilify/wiki/Lightning-Tower)
-- Missile tower
 - Plasma tower
 - Death ray tower
 - Radiation tower
