@@ -5,7 +5,7 @@ Rank 1 Monsters:<br>
 
 Rank 2 Monsters:<br>
 **[A]** Sentinel<br>
-**[B]** Death Knight (replace?)<br>
+**[B]** Zombie Bunny<br>
 **[C]** Exterminator
 
 Rank 3 Monsters:<br>
@@ -21,14 +21,23 @@ Basic Unit
 **Hornet**<br>
 Flying
 
-**Death Knight**<br>
-A reanimated ancient knight. Good defense.
+**Invader**<br>
+Like Scrapyard Robot, but more life and less damage.
+
+**Sentinel**<br>
+Fairly strong melee combat. Can fling enemies backwards with uppercut ability.
+
+**Zombie Bunny**<br>
+Lots of life. No attacks or any other abilities.
 
 **Exterminator**<br>
-Low damage, but range attack
+Low damage & life. Has range attack.
+
+**Talos**<br>
+Strongest direct melee unit.
 
 **Werewolf**<br>
-Deadly at close range, but has low life. When not in combat, it can howl - increasing the power of nearby monsters.
+Deadly at close range, but has low life. When not in combat, it can howl - increasing the damage of nearby monsters for some time.
 
 **Overlord**<br>
-A powerful alien warrior with the power to control gravity
+Pretty strong combat ability. Can control the gravity above itself, causing flying heroes to come crashing down into the ground.
